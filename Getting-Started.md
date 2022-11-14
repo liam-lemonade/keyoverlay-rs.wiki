@@ -1,3 +1,8 @@
+# Downloading
+The newest downloads for `keyoverlay-rs` can be found [here](https://github.com/TheRacc2/keyoverlay-rs/releases).
+
+Please ensure to download the correct release for your system. 
+
 # Requirements
 `keyoverlay-rs` requires the [Microsoft Visual C++ Redistributables](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) to be installed, as it is a rust program.
 
