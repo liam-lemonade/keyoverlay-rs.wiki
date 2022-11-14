@@ -29,3 +29,6 @@ Simply click "OK" and the program should start. It is recommended to stop the pr
 
 Now simply press "Quit" and `keyoverlay-rs` will exit.
 Note: This will shutdown all browser sources, they will no longer refresh and after a certain amount of time, will disconnect entirely.
+
+# Changing the keybinds
+`keyoverlay-rs` uses simple `json` for the configuration. Please see the [wiki page on keybinds](https://github.com/TheRacc2/keyoverlay-rs/wiki/keybinds) for information on configuring keybinds.
