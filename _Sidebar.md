@@ -1,5 +1,5 @@
 <ul>
-    <li><a href="youtube.com">Configuration</a>
+    <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Configuration">Configuration</a>
     <ul>
         <li>Keybinds</li>
         <ul>
