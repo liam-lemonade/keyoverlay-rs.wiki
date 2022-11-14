@@ -9,7 +9,7 @@
         <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Ports">Ports</a></li>
         <ul>
             <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Ports#web-server-port">Web Server</a></li>
-            <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Ports#sockets">Sockets</a></li>
+            <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Ports#socket-port">Sockets</a></li>
     </ul>
     </li>
 </ul>
