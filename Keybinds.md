@@ -1,3 +1,11 @@
+# Introductioon
+Keybinds are stored in the `settings.json` file under the key `"keys"`
+
+The default keybinds can be seen below:
+```json
+"keys": [ "Z", "X" ]
+```
+
 # Keycodes
 The keycodes used are from the [device_query](https://crates.io/crates/device_query) crate. The `enum` containing all codes can be seen below.
 
