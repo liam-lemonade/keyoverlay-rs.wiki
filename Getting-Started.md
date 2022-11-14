@@ -6,7 +6,7 @@
 
 ![prompt](https://github.com/TheRacc2/keyoverlay-rs/blob/main/wiki/images/first-time-prompt.png)
 
-Simply click "OK" and the program should start. It is recommended to stop the program immediately as the Keybinds are most likely incorrect.
+Simply click "OK" and the program should start. It is recommended to stop the program immediately as the keybinds are most likely incorrect.
 
 # Stopping keyoverlay-rs
 `keyoverlay-rs` hides in the tray on both windows and linux. For windows, follow the steps pictured below:
