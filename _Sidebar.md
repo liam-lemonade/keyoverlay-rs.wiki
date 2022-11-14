@@ -1,5 +1,5 @@
 <ul>
-    <li>Configuration
+    <li><a href="youtube.com">Configuration</a>
     <ul>
         <li>Keybinds</li>
         <ul>
