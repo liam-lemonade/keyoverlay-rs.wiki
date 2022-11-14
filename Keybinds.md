@@ -111,3 +111,9 @@ pub enum Keycode {
 }
 ```
 </details>
+
+## Example
+An example of valid keycodes for keys `,` and `/` can be seen below:
+```json
+"keys": [ "Comma", "Slash" ]
+```
