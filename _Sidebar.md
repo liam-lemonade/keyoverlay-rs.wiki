@@ -7,6 +7,9 @@
             <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Keybinds#masking">Masking</a></li>
         </ul>
         <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Ports">Ports</a></li>
+        <ul>
+            <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Ports#webserver">Web Server</a></li>
+            <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Ports#sockets">Sockets</a></li>
     </ul>
     </li>
 </ul>
