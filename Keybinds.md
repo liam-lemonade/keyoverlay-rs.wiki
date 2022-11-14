@@ -117,3 +117,12 @@ An example of valid keycodes for keys `,` and `/` can be seen below:
 ```json
 "keys": [ "Comma", "Slash" ]
 ```
+
+# Masking
+Masking keycodes allows a key like `Comma` to show up as `Z` on the overlay. Generally, this looks nicer.
+
+## Example
+An example of valid masking for the keys `,` and `/` can be seen below:
+```json
+"keys": [ "Comma:Z", "Slash:X" ]
+```
