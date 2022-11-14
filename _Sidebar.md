@@ -6,7 +6,7 @@
             <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Keybinds#keycodes">Keycodes</a></li>
             <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Keybinds#masking">Masking</a></li>
         </ul>
-        <li>Ports</li>
+        <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Ports">Ports</a></li>
     </ul>
     </li>
 </ul>
