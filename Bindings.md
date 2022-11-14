@@ -1,4 +1,4 @@
-```
+```rust
 pub enum Keycode {
     Key0,
     Key1,
