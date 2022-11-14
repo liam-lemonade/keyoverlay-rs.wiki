@@ -10,4 +10,4 @@ See [this page](https://github.com/TheRacc2/keyoverlay/wiki/Ports) for more info
 
 The port defined in the [configuration file](https://github.com/TheRacc2/keyoverlay/wiki/Configuration) under the key `socket_port` will be used by [simple-websockets](https://crates.io/crates/simple-websockets).
 
-See [this page](https://github.com/TheRacc2/keyoverlay/wiki/Ports) for more information.
+See [this page](https://github.com/TheRacc2/keyoverlay/wiki/Ports#socket-port) for more information.
