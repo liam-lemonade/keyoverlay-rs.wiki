@@ -1,5 +1,9 @@
 # WebServer Port
-`keyoverlay` uses [actix](https://actix.rs/) to serve content from `localhost`. The port defined in the [configuration file](https://github.com/TheRacc2/keyoverlay/wiki/Configuration) under the key `web_port` will be used by `actix`.
+`keyoverlay` uses [actix](https://actix.rs/) to serve content from `localhost`.
+
+The port defined in the [configuration file](https://github.com/TheRacc2/keyoverlay/wiki/Configuration) under the key `web_port` will be used by `actix`.
 
 # Socket Port
-`keyoverlay` uses [simple-websockets](https://crates.io/crates/simple-websockets) for websocket connections as `actix` is very complicated and I'm not experienced enough with rust to use it properly. The port defined in the [configuration file](https://github.com/TheRacc2/keyoverlay/wiki/Configuration) under the key `socket_port` will be used by `simple-websockets`.
+`keyoverlay` uses [simple-websockets](https://crates.io/crates/simple-websockets) for websocket connections as `actix` is very complicated and I'm not experienced enough with rust to use it properly.
+
+The port defined in the [configuration file](https://github.com/TheRacc2/keyoverlay/wiki/Configuration) under the key `socket_port` will be used by `simple-websockets`.
