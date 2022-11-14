@@ -1,9 +1,10 @@
 <ul>
     <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Configuration">Configuration</a>
     <ul>
-        <li>Keybinds</li>
+        <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Keybinds">Keybinds</a></li>
         <ul>
-            <li>Masking</li>
+            <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Keybinds#keycodes">Keycodes</a></li>
+            <li><a href="https://github.com/TheRacc2/keyoverlay/wiki/Keybinds#masking">Masking</a></li>
         </ul>
         <li>Ports</li>
     </ul>
