@@ -1,1 +1,13 @@
-j
+# Requirements
+`keyoverlay-rs` requires the [Microsoft Visual C++ Redistributables](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) to be installed, as it is a rust program.
+
+# First-Time Setup
+`keyoverlay-rs` will prompt you with a message similar to the one shown below:
+
+![prompt](https://i.imgur.com/DsO0Lsz.png)
+
+Simply click "OK" and the program should start. It is recommended to stop the program immediately as the Keybinds are most likely incorrect.
+
+# Stopping keyoverlay-rs
+`keyoverlay-rs` hides in the tray on both windows and linux. For windows, follow the steps pictures below:
+
