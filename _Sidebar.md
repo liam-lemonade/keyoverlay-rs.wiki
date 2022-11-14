@@ -1,5 +1,5 @@
 <ul>
-    <li><a href="https://github.com/TheRacc2/keyoverlay-rs/wiki/Setup">Getting Started<a></li>
+    <li><a href="https://github.com/TheRacc2/keyoverlay-rs/wiki/Getting-Started">Getting Started<a></li>
     <li><a href="https://github.com/TheRacc2/keyoverlay-rs/wiki/Configuration">Configuration</a>
     <ul>
         <li><a href="https://github.com/TheRacc2/keyoverlay-rs/wiki/Keybinds">Keybinds</a></li>
