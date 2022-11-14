@@ -1,3 +1,9 @@
+# Keycodes
+The keycodes used are from the [device_query](https://crates.io/crates/device_query) crate. The `enum` containing all codes can be seen below.
+
+<details>
+<summary>Expand</summary>
+
 ```rust
 pub enum Keycode {
     Key0,
@@ -104,3 +110,4 @@ pub enum Keycode {
     Slash,
 }
 ```
+</details>
