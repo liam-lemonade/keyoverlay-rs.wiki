@@ -1,0 +1,2 @@
+# Masking keys
+Key masking can be used to display a different bit of text on the overlay. This can be done by editing the `"keys"` value in the `settings.json` to follow a similar structure: `"keys": ["Z:1", "X:2" ],`
