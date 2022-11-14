@@ -11,10 +11,16 @@ Simply click "OK" and the program should start. It is recommended to stop the pr
 # Stopping keyoverlay-rs
 `keyoverlay-rs` hides in the tray on both windows and linux. For windows, follow the steps pictured below:
 
+<details>
+<summary>Expand</summary>
+
 ![step1](https://github.com/TheRacc2/keyoverlay-rs/blob/main/wiki/images/closing-step1.png)
 
 ![step2](https://github.com/TheRacc2/keyoverlay-rs/blob/main/wiki/images/closing-step2.png)
 
 ![step3](https://github.com/TheRacc2/keyoverlay-rs/blob/main/wiki/images/closing-step3.png)
 
-Now simply press "Quit" and `keyoverlay-rs` will exit. Note: This will shutdown all browser sources, they will no longer refresh and after a certain amount of time, will disconnect entirely.
+</details>
+
+Now simply press "Quit" and `keyoverlay-rs` will exit.
+Note: This will shutdown all browser sources, they will no longer refresh and after a certain amount of time, will disconnect entirely.
