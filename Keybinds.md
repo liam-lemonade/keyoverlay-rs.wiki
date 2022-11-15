@@ -1,4 +1,4 @@
-# Introductioon
+# Introduction
 Keybinds are stored in the `settings.json` file under the key `"keys"`
 
 The default keybinds can be seen below:
