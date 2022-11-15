@@ -11,6 +11,7 @@
         <ul>
             <li><a href="https://github.com/TheRacc2/keyoverlay-rs/wiki/Keybinds#keycodes">Keycodes</a></li>
             <li><a href="https://github.com/TheRacc2/keyoverlay-rs/wiki/Keybinds#masking">Masking</a></li>
+            <li><a href="https://github.com/TheRacc2/keyoverlay-rs/wiki/Keybinds#the-reset-key">Reset</a></li>
         </ul>
         <br>
         <li><a href="https://github.com/TheRacc2/keyoverlay-rs/wiki/Ports">Ports</a></li>
