@@ -138,3 +138,12 @@ An example of valid masking for the keys Comma and Slash can be seen below:
 ```json
 "keys": [ ",:Z", "/:X" ]
 ```
+
+# The reset key
+The `reset` key transmits data to the overlay that can be used to reset counters and other things. 
+`reset` uses the same keycode system as the keybindings.
+
+By default, this resets all counters back to 0. The default key for `reset` can be seen below:
+```json
+"reset": "End"
+```
