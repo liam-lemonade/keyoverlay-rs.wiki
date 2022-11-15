@@ -8,6 +8,7 @@ The default keybinds can be seen below:
 
 # Keycodes
 The keycodes used are from the [rdev](https://crates.io/crates/rdev) crate. The `match` statement containing all codes can be seen below.
+
 When selecting a code, the one in quotes is what the configuration file will recognize. e.g. `/` for `Slash`
 
 <details>
@@ -125,15 +126,15 @@ match key {
 ```
 </details>
 
-An example of valid keycodes for keys `,` and `/` can be seen below:
+An example of valid keycodes for keys Comma and Slash can be seen below:
 ```json
-"keys": [ "Comma", "Slash" ]
+"keys": [ ",", "/" ]
 ```
 
 # Masking
 Masking keycodes allows a key like `Comma` to show up as `Z` on the overlay. Generally, this looks nicer.
 
-An example of valid masking for the keys `,` and `/` can be seen below:
+An example of valid masking for the keys Comma and Slash can be seen below:
 ```json
-"keys": [ "Comma:Z", "Slash:X" ]
+"keys": [ ",:Z", "/:X" ]
 ```
