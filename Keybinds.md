@@ -22,7 +22,7 @@ match key {
     Key::CapsLock => "CapsLock",
     Key::ControlLeft => "ControlLeft",
     Key::ControlRight => "ControlRight",
-    Key::Delete => "Delte",
+    Key::Delete => "Delete",
     Key::DownArrow => "ArrowDown",
     Key::End => "End",
     Key::Escape => "Escape",
@@ -119,7 +119,7 @@ match key {
     Key::Kp7 => "7",
     Key::Kp8 => "8",
     Key::Kp9 => "9",
-    Key::KpDelete => "Delte",
+    Key::KpDelete => "Delete",
     Key::Function => "Function",
     Key::Unknown(_) => "Unknown",
 }
