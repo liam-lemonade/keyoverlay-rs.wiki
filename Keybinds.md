@@ -11,6 +11,8 @@ The keycodes used are from the [rdev](https://crates.io/crates/rdev) crate. The 
 
 When selecting a code, the one in quotes is what the configuration file will recognize. e.g. `/` for `Slash`
 
+Keycodes are not case sensitive, but without a [mask](https://github.com/TheRacc2/keyoverlay-rs/wiki/Keybinds#masking), they will show up in the same case on the overlay.
+
 <details>
 <summary>Expand</summary>
 
