@@ -143,7 +143,8 @@ An example of valid masking for the keys Comma and Slash can be seen below:
 
 # The reset key
 The `reset` key transmits data to the overlay that can be used to reset counters and other things. 
-`reset` uses the same keycode system as the keybindings.
+
+`reset` uses the same keycode system as the keybindings, although the text case for `reset` has absolutely no effect as the message `"reset"` is always sent in lowercase over the websocket.
 
 By default, this resets all counters back to 0. The default key for `reset` can be seen below:
 ```json
